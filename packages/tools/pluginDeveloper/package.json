@@ -15,7 +15,7 @@
   "dependencies": {
     "@toonflow/file": "workspace:*",
     "fflate": "0.8.3",
-    "zod": "4.6.2"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@toonflow/nodes-scaffold": "workspace:*",
@@ -27,6 +27,6 @@
     "sass": "1.104.0",
     "typescript": "6.0.3",
     "vue": "3.5.42",
-    "vite": "8.2.2"
+    "vite": "8.2.4"
   }
 }
